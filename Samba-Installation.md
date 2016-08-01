@@ -1,4 +1,4 @@
-## Samba Install (Ubuntu 14.04 기준)
+## Ubuntu 14.04 기준
 
 1. 삼바 설치
   * sudo apt-get install samba
