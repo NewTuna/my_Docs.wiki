@@ -1,6 +1,4 @@
-## Ubuntu 14.04 기준
-
-1. 삼바 설치
+1. 삼바 설치 (Ubuntu 14.04 기준)
   * sudo apt-get install samba
   * ~~sudo apt-get install system-config-samba (GUI 삼바)~~
 
