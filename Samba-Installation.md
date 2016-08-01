@@ -27,7 +27,7 @@
     > smbd stop/waiting <br/>
     > smbd start/running, process 327 <br/>
 
-5. IP로 삼바접속 <br/><br/><br/><br/><br/>
+5. IP로 삼바접속 <br/><br/><br/>
 
 ## Reference
 
