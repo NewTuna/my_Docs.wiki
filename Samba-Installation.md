@@ -39,3 +39,4 @@
 
 해결책
 > * [SSH 터널링](http://kingfisher.pe.kr/%EC%99%B8%EB%B6%80-%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC%EC%97%90%EC%84%9C-nas%EC%9D%98-%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC-%EB%93%9C%EB%9D%BC%EC%9D%B4%EB%B8%8C-%EC%82%AC%EC%9A%A9/)
+> * [포트 우회](http://blog.djjproject.com/52)
