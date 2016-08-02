@@ -31,17 +31,7 @@
 
 ## Reference
 
-  > 해당 설정에도 Samba에 접속되지 않은 경우 다음과 같은 조치
-
-6. SELinux(Security Enhanced Linux) 비활성
-  <pre>
-  cat /etc/selinux/config | grep ^SELINUX=  입력 후
-  SELINUX=enforcing                         같이 출력되면 비활성화 시킴
-  vi /etc/selinux/config                    입력 해서 다음과 같이 변경
-  &nbsp; > #     disabled - No SELinux policy is loaded.
-  &nbsp; > SELINUX=disabled
-  &nbsp; > # SELINUXTYPE= can take one of these two values:
-  setenforce 0                              실행
-  </pre>
-
-7. 포트(Port) 열기
+> 외부 네트워크에서 Samba에 접속하려면 다음과 같은 문제가 있다.
+> * 기본적으로 같은 Subnet(게이트웨이를 같이 사용하는 내부 네트워크)에서만 공유가 가능하다.
+> * 국내 ISP는 보안상의 이유로 SMB포트인 139/445포트를 거의 막아뒀다.
+> * CIFS/SBM가 사용하는 139/445포트는 Windows 환경에서 변경할 수 없다.
